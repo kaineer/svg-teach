@@ -36,3 +36,8 @@ const classes = (el, classObject = null) => {
     list.toggle(key, classObject[key]);
   });
 };
+
+const playerPos = {
+  x: 1,
+  y: 1,
+};
