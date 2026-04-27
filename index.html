@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+  <head>
+    <title>SVG sample</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main></main>
+    <div class="arrows">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 64 64"
+        width="64"
+        height="64"
+      >
+        <defs>
+          <style>
+            .arrow-bg {
+              fill: #f0f0f0;
+              stroke: #ccc;
+              stroke-width: 1;
+            }
+            .arrow-bg:hover {
+              fill: #e0e0e0;
+              cursor: pointer;
+            }
+            .arrow {
+              fill: none;
+              stroke: #333;
+              stroke-width: 2;
+              stroke-linecap: round;
+              stroke-linejoin: round;
+            }
+          </style>
+        </defs>
+
+        <!-- Вверх -->
+        <g id="arrow-up">
+          <rect class="arrow-bg" x="21" y="2" width="22" height="20" rx="2" />
+          <polyline
+            class="arrow"
+            points="32,7 24,15 29,15 29,18 35,18 35,15 40,15"
+          />
+        </g>
+
+        <!-- Вниз -->
+        <g id="arrow-down">
+          <rect class="arrow-bg" x="21" y="42" width="22" height="20" rx="2" />
+          <polyline
+            class="arrow"
+            points="32,57 40,49 35,49 35,46 29,46 29,49 24,49"
+          />
+        </g>
+
+        <!-- Влево -->
+        <g id="arrow-left">
+          <rect class="arrow-bg" x="2" y="21" width="20" height="22" rx="2" />
+          <polyline
+            class="arrow"
+            points="7,32 15,24 15,29 18,29 18,35 15,35 15,40"
+          />
+        </g>
+
+        <!-- Вправо -->
+        <g id="arrow-right">
+          <rect class="arrow-bg" x="42" y="21" width="20" height="22" rx="2" />
+          <polyline
+            class="arrow"
+            points="57,32 49,40 49,35 46,35 46,29 49,29 49,24"
+          />
+        </g>
+
+        <!-- Центральный кружок (опционально, для эстетики) -->
+        <circle
+          cx="32"
+          cy="32"
+          r="8"
+          fill="#ddd"
+          stroke="#ccc"
+          stroke-width="1"
+        />
+      </svg>
+    </div>
+    <script src="./labyrinth.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

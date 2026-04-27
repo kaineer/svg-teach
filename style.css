@@ -1,0 +1,41 @@
+:root {
+  --item-size: 20px;
+  --item-gap: 6px;
+}
+
+body {
+  text-align: center;
+}
+
+.item {
+  outline: solid 1px #999;
+  width: var(--item-size);
+  height: var(--item-size);
+  border-radius: 8px;
+
+  &.filled {
+    background-color: #ccc;
+  }
+
+  &.player {
+    background-color: #366;
+  }
+}
+
+main {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--item-gap);
+
+  margin: 0 auto;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  gap: var(--item-gap);
+}
+
+.arrows {
+  margin-top: 64px;
+}
